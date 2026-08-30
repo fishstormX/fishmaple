@@ -8,9 +8,9 @@ server:
   key-store-type: JKS
   protocol: TLS
 logging:
-  config: classpath:log4j2.yml
   level:
    root: WARN
+   fishmaple: INFO
 spring:
  fisea:
   log: true
